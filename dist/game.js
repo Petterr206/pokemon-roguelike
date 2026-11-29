@@ -447,4 +447,15 @@ window.addEventListener('keydown',event=>{
  }
  keys[key]=true;
 });
-window.addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);window.addEventListener('blur',()=>{keys={};mouse.down=false});function point(e){let r=c.getBoundingClientRect();mouse.x=(e.clientX-r.left)*800/r.width;mouse.y=(e.clientY-r.top)*500/r.height}c.addEventListener('pointermove',point);c.addEventListener('pointerdown',e=>{point(e);if(state==='battle')mouse.down=true;c.setPointerCapture(e.pointerId)});c.addEventListener('pointerup',()=>mouse.down=false);c.addEventListener('pointercancel',()=>mouse.down=false);document.querySelector('#start').onclick=()=>returnHall();document.querySelector('#play').onclick=()=>{document.querySelector('#game').scrollIntoView({behavior:'smooth',block:'center'});if(state==='menu')returnHall()};updateHud();requestAnimationFrame(tick);
+window.addEventListener('keyup',e=>keys[e.key.toLowerCase()]=false);window.addEventListener('blur',()=>{keys={};mouse.down=false});function point(e){let r=c.getBoundingClientRect();mouse.x=(e.clientX-r.left)*800/r.width;mouse.y=(e.clientY-r.top)*500/r.height}c.addEventListener('pointermove',point);c.addEventListener('pointerdown',e=>{point(e);if(state==='battle')mouse.down=true;c.setPointerCapture(e.pointerId)});c.addEventListener('pointerup',()=>mouse.down=false);c.addEventListener('pointercancel',()=>mouse.down=false);
+
+// The render loop uses modules loaded by the remaining scripts.
+document.addEventListener('DOMContentLoaded',()=>{
+ document.querySelector('#start').onclick=returnHall;
+ document.querySelector('#play').onclick=()=>{
+  document.querySelector('#game').scrollIntoView({behavior:'smooth',block:'center'});
+  if(state==='menu')returnHall();
+ };
+ updateHud();
+ requestAnimationFrame(tick);
+},{once:true});
