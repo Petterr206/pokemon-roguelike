@@ -1,0 +1,5 @@
+Pokémon character sprites: PokeAPI sprites repository
+https://github.com/PokeAPI/sprites
+The repository identifies its image contents as copyright The Pokémon Company.
+Local copies are included for this fan-game prototype.
+Animated sprites from the generation-v/black-white/animated directory of the same repository.

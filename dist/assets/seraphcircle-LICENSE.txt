@@ -1,0 +1,61 @@
+**TERMS OF USE - LICENSE AGREEMENT**
+
+**Last Updated:** [March 16th, 2025]
+
+By using the contents of this asset pack (the "Assets"), you (the "Licensee") agree to be bound by the terms and conditions of this License Agreement (the "Agreement"). If you do not agree to these terms, do not use the Assets.
+
+**1. License Grant:**
+
+Subject to the terms and conditions of this Agreement, SeraphCircle (the "Licensor") grants the Licensee a non-exclusive, perpetual, worldwide, royalty-free license to use, modify, and incorporate the Assets into:
+
+* Video games (commercial or non-commercial).
+* Software applications (commercial or non-commercial).
+* Animations, films, and videos (commercial or non-commercial).
+* Illustrations, graphics, and other visual media (commercial or non-commercial).
+* Educational materials.
+* Other creative projects.
+
+**2. Restrictions:**
+
+The Licensee is expressly prohibited from the following:
+
+* **Direct and Intentional Redistribution:** Distributing the Assets, or any part thereof, as standalone assets or as part of an asset pack, whether in their original or modified forms, for free or for commercial gain. 
+* **Use in Non-Fungible Tokens (NFTs):** Using the Assets, or any derivative works thereof, as the primary or significant component of any Non-Fungible Token (NFT) or in any blockchain-based product where the Assets constitute the core value proposition. This restriction applies regardless of whether the Assets are in their original or modified form.
+* **Misleading Attribution:** Claiming ownership or authorship of the original Assets provided by the Licensor. Proper attribution, where reasonably possible and customary, is appreciated but not mandatory.
+
+**3. Examples for Clarification:**
+
+* **Permitted Use:** You may use the Assets to create characters, environments, items, or visual effects within your video game and distribute that video game commercially.
+* **Permitted Use:** You may modify the Assets to fit the aesthetic of your animated film and distribute that film commercially.
+* **Prohibited Use:** You may not take the Assets and sell them individually or as a collection on an asset store.
+* **Prohibited Use:** You may not create an NFT where the primary visual element is one of the Assets, even if you have made minor modifications.
+
+**4. Intellectual Property:**
+
+The Licensor retains all right, title, and interest in and to the Assets, including all copyright and other intellectual property rights. The Licensee acknowledges that this Agreement grants a license to use the Assets and does not transfer ownership.
+
+**5. Disclaimer of Warranties:**
+
+THE ASSETS ARE PROVIDED "AS IS" AND WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE LICENSOR DOES NOT WARRANT THAT THE ASSETS WILL BE UNINTERRUPTED OR ERROR-FREE.
+
+**6. Limitation of Liability:**
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES) ARISING OUT OF OR RELATING TO THE USE OF OR INABILITY TO USE THE ASSETS, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. THE LICENSOR'S TOTAL LIABILITY TO THE LICENSEE FOR ALL CLAIMS ARISING OUT OF OR RELATING TO THIS AGREEMENT SHALL NOT EXCEED THE AMOUNT PAID BY THE LICENSEE FOR THE ASSETS (IF ANY).
+
+**7. Indemnification:**
+
+The Licensee agrees to indemnify, defend, and hold harmless the Licensor and its affiliates, officers, directors, employees, agents, and licensors from and against any and all claims, liabilities, damages, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising out of or relating to the Licensee's use of the Assets or any breach of this Agreement by the Licensee.
+
+**8. Termination:**
+
+The Licensor may terminate this Agreement if the Licensee breaches any of the terms and conditions herein. Upon termination, the Licensee must cease all use of the Assets and destroy all copies in their possession or control.
+
+**9. Entire Agreement:**
+
+This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior or contemporaneous communications and proposals, whether oral or written.
+
+**10. Contact:**
+
+If you have any questions about this Agreement, please contact us at seraphcircle@gmail.com.
+
+Thank you for using SeraphCircle asset packs!
